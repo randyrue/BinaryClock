@@ -1,0 +1,1 @@
+Simple binary clock adapted from the RollingClock.
